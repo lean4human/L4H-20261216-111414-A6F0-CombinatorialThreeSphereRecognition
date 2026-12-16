@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "cc056a211727aac5344d18085290a1d804facaab0e5d421168c8723ae181436e",
-      "source": {
-        "revision": "84b8b21063e58e8bf139d19d70d97d8a0ea2faf2",
-        "path": "README.md",
-        "sha256": "2802b818bd3692a82848b902ff4dd5bc216f007f78d71e8c80b7c666095899e3",
-        "authors": [
-          "J. Hyam Rubinstein",
-          "Abigail Thompson"
-        ],
-        "locator": "Open Problem Garden, node 37161, Discussion, three-sphere",
-        "prior_credit": "The Garden credits Rubinstein. Thompson gave a second proof of decidability."
-      },
       "reading": {
         "en": {
           "statement": "An algorithm decides whether a triangulated closed three-manifold is combinatorially equivalent to $S^3$.",
@@ -36,7 +23,44 @@
           "title": "组合三维球面的识别",
           "value": "三维球面识别可判定。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Inputs outside the promise can be rejected by testing that every vertex link is a triangulated two-sphere.",
+        "correspondence": {
+          "conclusion": "A single total computable predicate gives correct answers on all promised inputs.",
+          "correspondence": "The sphere predicate tests the boundary of a four-simplex up to Pachner moves and labels, so its restriction to closed three-manifolds is exactly the recognition predicate.",
+          "definitions": "A code is a list of lists of natural numbers naming facets. Order and repetitions disappear on decoding. Each facet has d+1 distinct vertices. For a vertex, remove it from each incident facet to get the link. Closedness requires a nonempty pure complex and sphere links at all vertices. A move exchanges the facets containing A for those containing B. Every other facet contains neither A nor B as a subset, so the link of A is exactly the boundary of B and B is absent. Swapping A and B reverses the move. Each simplicial relabeling extends on its finite support to a permutation of the naturals. Transport all later moves by the inverse permutation to absorb relabelings into the freely labeled endpoint.",
+          "hypotheses": "Use finite facet lists of closed combinatorial three-manifolds and compare with the boundary of a four-simplex.",
+          "reviewer": "site-review-n-pZ0qJyeiZYpuWOaA_K2wfJlfpJ-sBBeo5-6vEdLWw",
+          "scope": "No running time bound is asserted. In dimension three topological sphere recognition also tests PL type by uniqueness of the PL structure.",
+          "source_statement": "An algorithm decides whether a triangulated closed three-manifold is combinatorially equivalent to $S^3$."
+        },
+        "dependencies": "Mathlib computable predicates on nested lists, finite sets of facets and reflexive transitive closure.",
+        "domains": "Use finite facet lists of closed combinatorial three-manifolds and compare with the boundary of a four-simplex.",
+        "evidence": {
+          "audit_sha256": "24c17abd8bb6578400815613f5ef43bcb6cf0d6d396ebd63a5a8302d2293e9ca",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5a7efb17a2bcbf6b0a566c070d886e6762498d1cf5d751153c85a81764f15e16"
+        },
+        "nonvacuity": "The boundary of a four-simplex is accepted. Disjoint copies give a negative input.",
+        "preparer": "site-publication-84b8b21063e58e8bf139d19d70d97d8a0ea2faf2",
+        "reviewer": "site-review-n-pZ0qJyeiZYpuWOaA_K2wfJlfpJ-sBBeo5-6vEdLWw",
+        "source_sha256": "2802b818bd3692a82848b902ff4dd5bc216f007f78d71e8c80b7c666095899e3",
+        "target_digest": "cc056a211727aac5344d18085290a1d804facaab0e5d421168c8723ae181436e"
+      },
+      "source": {
+        "authors": [
+          "J. Hyam Rubinstein",
+          "Abigail Thompson"
+        ],
+        "locator": "Open Problem Garden, node 37161, Discussion, three-sphere",
+        "path": "README.md",
+        "prior_credit": "The Garden credits Rubinstein. Thompson gave a second proof of decidability.",
+        "revision": "84b8b21063e58e8bf139d19d70d97d8a0ea2faf2",
+        "sha256": "2802b818bd3692a82848b902ff4dd5bc216f007f78d71e8c80b7c666095899e3"
+      },
+      "state": "ready",
+      "target_digest": "cc056a211727aac5344d18085290a1d804facaab0e5d421168c8723ae181436e"
     }
   }
 }
