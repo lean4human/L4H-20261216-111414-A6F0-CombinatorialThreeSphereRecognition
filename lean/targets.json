@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-111414-A6F0-CombinatorialThreeSphereRecognition",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "cc056a211727aac5344d18085290a1d804facaab0e5d421168c8723ae181436e",
+      "source": {
+        "revision": "84b8b21063e58e8bf139d19d70d97d8a0ea2faf2",
+        "path": "README.md",
+        "sha256": "2802b818bd3692a82848b902ff4dd5bc216f007f78d71e8c80b7c666095899e3",
+        "authors": [
+          "J. Hyam Rubinstein",
+          "Abigail Thompson"
+        ],
+        "locator": "Open Problem Garden, node 37161, Discussion, three-sphere",
+        "prior_credit": "The Garden credits Rubinstein. Thompson gave a second proof of decidability."
+      },
+      "reading": {
+        "en": {
+          "statement": "An algorithm decides whether a triangulated closed three-manifold is combinatorially equivalent to $S^3$.",
+          "title": "Recognition of the combinatorial three-sphere",
+          "value": "Three-sphere recognition is decidable."
+        },
+        "zh": {
+          "statement": "存在算法判定给定的闭三维流形三角剖分是否与 $S^3$ 组合等价。",
+          "title": "组合三维球面的识别",
+          "value": "三维球面识别可判定。"
+        }
+      }
+    }
+  }
 }
