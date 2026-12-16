@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "三球枚举本身不能决定所有负实例",
+      "clause": "algorithm",
+      "conclusion": "目标肯定一个完整判定算法的存在",
+      "definitions": "可计算谓词实现有限编码的是非判定",
+      "dependencies": "递归论的列表编码允许重复项去重",
+      "hypotheses": "仅在三流形承诺上要求等价正确",
+      "nonvacuity": "四维单形的边界提供有效肯定输入",
+      "quantifiers": "同一全算法适用于每个三维输入表",
+      "scope_and_credit": "讨论归功于原三球面识别算法作者",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "一个四面体的顶点链接仅是三角形盘",
+      "clause": "domain",
+      "conclusion": "这些条件排除边界并给出三维流形",
+      "definitions": "顶点链接由含该点的四点面删点给出",
+      "dependencies": "用二维双星等价实现链接球面条件",
+      "hypotheses": "非空纯三维且每个链接为组合二球面",
+      "nonvacuity": "标准边界顶点链接正好是四面体边界",
+      "quantifiers": "逐一要求所有四点面与所有顶点链接",
+      "scope_and_credit": "只需处理原讨论指定的三维流形域",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "边界自身用零步即可，两不交球则不行",
+      "clause": "target",
+      "conclusion": "输出真恰当且仅当能到四维单形边界",
+      "definitions": "每步两侧非空不交且合计恰好五点",
+      "dependencies": "依赖三球面识别定理及组合等价刻画",
+      "hypotheses": "三维闭流形间可用双星变换定理",
+      "nonvacuity": "五个四点面组成一个明确的肯定例子",
+      "quantifiers": "对每个有效输入允许任意终点五点集",
+      "scope_and_credit": "文献仅概述识别算法，未假定形式证明",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5a7efb17a2bcbf6b0a566c070d886e6762498d1cf5d751153c85a81764f15e16",
+  "repository": "lean4human/L4H-20261216-111414-A6F0-CombinatorialThreeSphereRecognition",
+  "reviewer_operation": "site-review-n-pZ0qJyeiZYpuWOaA_K2wfJlfpJ-sBBeo5-6vEdLWw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "三维陈述要求对所有闭组合三流形的有限编码统一决定是否为三球面。核对输入的纯性、每个顶点的二维球面链接、五点单形边界和有限步可达，两侧算法正确性均保留。",
+  "source_digest": "2802b818bd3692a82848b902ff4dd5bc216f007f78d71e8c80b7c666095899e3",
+  "target_id": "proposition"
+}
